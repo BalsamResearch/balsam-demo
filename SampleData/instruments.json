@@ -1,0 +1,90 @@
+[
+  {
+    "Symbol": "CL",
+    "Name": "Light Crude Oil",
+    "PointValue": 1000.0,
+    "TickSize": 0.01,
+    "InstrumentType": "Future",
+    "Currency": "USD",
+    "Exchange": "NYMEX",
+    "DecimalsToDisplay": 2,
+    "Sector": "Energy"
+  },
+  {
+    "Symbol": "EC",
+    "Name": "EuroFX",
+    "PointValue": 125000.0,
+    "TickSize": 5E-05,
+    "InstrumentType": "Future",
+    "Currency": "USD",
+    "Exchange": "CME",
+    "DecimalsToDisplay": 5,
+    "Sector": "Currencies"
+  },
+  {
+    "Symbol": "ES",
+    "Name": "E-mini S&P 500",
+    "PointValue": 50.0,
+    "TickSize": 0.25,
+    "InstrumentType": "Future",
+    "Currency": "USD",
+    "Exchange": "CME",
+    "DecimalsToDisplay": 2,
+    "Sector": "Equities"
+  },
+  {
+    "Symbol": "GC",
+    "Name": "Gold",
+    "PointValue": 100.0,
+    "TickSize": 0.1,
+    "InstrumentType": "Future",
+    "Currency": "USD",
+    "Exchange": "COMEX",
+    "DecimalsToDisplay": 1,
+    "Sector": "Metals"
+  },
+  {
+    "Symbol": "JY",
+    "Name": "Japanese Yen",
+    "PointValue": 12500000.0,
+    "TickSize": 5E-07,
+    "InstrumentType": "Future",
+    "Currency": "USD",
+    "Exchange": "CME",
+    "DecimalsToDisplay": 7,
+    "Sector": "Currencies"
+  },
+  {
+    "Symbol": "NG",
+    "Name": "Natural Gas",
+    "PointValue": 10000.0,
+    "TickSize": 0.001,
+    "InstrumentType": "Future",
+    "Currency": "USD",
+    "Exchange": "NYMEX",
+    "DecimalsToDisplay": 3,
+    "Sector": "Energy"
+  },
+  {
+    "Symbol": "S",
+    "Name": "Soybeans",
+    "PointValue": 50.0,
+    "TickSize": 0.25,
+    "InstrumentType": "Future",
+    "Currency": "USD",
+    "Exchange": "CBOT",
+    "DecimalsToDisplay": 2,
+    "Sector": "Grains"
+  },
+  {
+    "Symbol": "TY",
+    "Name": "Treasury Note 10 Yr",
+    "PointValue": 1000.0,
+    "TickSize": 0.015625,
+    "InstrumentType": "Future",
+    "Currency": "USD",
+    "Exchange": "CBOT",
+    "DecimalsToDisplay": 6,
+    "Sector": "Bonds"
+  }
+]
